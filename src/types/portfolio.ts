@@ -28,13 +28,18 @@ export interface EducationItem {
 
 export interface Project {
   id: string;
-  year: string;
-  tagline: string;
   title: string;
+  subtitle?: string;
   description: string;
+  category?: string;
+  tags: string[];
+  featured?: boolean;
+  image?: string;
+  demoUrl?: string;
+  githubUrl?: string;
   highlights: string[];
-  techStack: string[];
-  mockupStats: {
+  year?: string;
+  mockupStats?: {
     label: string;
     value: string;
   }[];

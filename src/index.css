@@ -689,7 +689,13 @@ body.light-theme .navbar.scrolled {
     gap: 0.5rem;
 }
 
-/* Projects Card */
+/* Projects List & Card */
+.projects-list {
+    display: flex;
+    flex-direction: column;
+    gap: 2.5rem;
+}
+
 .project-card {
     align-items: center;
 }
@@ -745,6 +751,85 @@ body.light-theme .navbar.scrolled {
     font-size: 0.8rem;
     font-weight: 500;
     border: 1px solid var(--border-color);
+}
+
+.project-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.75rem;
+    margin-top: 1.25rem;
+}
+
+.project-actions .btn-sm {
+    padding: 0.45rem 1rem;
+    font-size: 0.85rem;
+}
+
+/* Project Visual & Dashboard Mockups */
+.visual-mockup {
+    min-height: 220px;
+    display: flex;
+    flex-direction: column;
+}
+
+.visual-body {
+    padding: 1.25rem;
+    flex: 1;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.mockup-image-wrap {
+    width: 100%;
+    height: 100%;
+    position: relative;
+    border-radius: var(--radius-sm);
+    overflow: hidden;
+}
+
+.mockup-img {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+    border-radius: var(--radius-sm);
+    display: block;
+}
+
+.mockup-fallback-card, .mockup-fallback {
+    width: 100%;
+    padding: 2.25rem 1.5rem;
+    background: linear-gradient(135deg, rgba(99, 102, 241, 0.08) 0%, rgba(20, 184, 166, 0.08) 100%);
+    border: 1px dashed var(--border-color);
+    border-radius: var(--radius-sm);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    gap: 0.75rem;
+}
+
+.fallback-badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.4rem;
+    padding: 0.25rem 0.75rem;
+    background: rgba(99, 102, 241, 0.15);
+    color: var(--accent-indigo);
+    border-radius: var(--radius-full);
+    font-size: 0.8rem;
+    font-weight: 600;
+}
+
+.mockup-fallback-card h4, .mockup-fallback h4 {
+    font-size: 1.15rem;
+    color: var(--text-primary);
+}
+
+.mockup-fallback-card p, .mockup-fallback p {
+    font-size: 0.85rem;
+    color: var(--text-muted);
 }
 
 /* Project Mockup Dashboard */
