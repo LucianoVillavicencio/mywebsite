@@ -37,3 +37,7 @@ build
 # Temporary / OS
 thumbs.db
 Desktop.ini
+
+# Internal guides / notes
+src/data/projects/README.md
+

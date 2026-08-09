@@ -8,13 +8,12 @@ export const gymSystem: Project = {
   category: "Full-Stack Web App",
   tags: ["React", "TypeScript", "Vite", "Node.js", "Express", "MySQL", "API REST"],
   featured: true,
+  image: "/projects/gym-system-preview.png",
+  demoUrl: "https://gym-system.vercel.app/",
+  githubUrl: "https://github.com/LucianoVillavicencio/UTN-DSW-Furrer-Lovato-Villavicencio",
   highlights: [
     "Diseñado e implementado con arquitectura cliente-servidor desacoplada.",
     "Interfaz intuitiva y adaptativa para recepción, entrenadores y usuarios.",
     "API REST estructurada con persistencia relacional en MySQL."
-  ],
-  mockupStats: [
-    { label: "Socios Activos", value: "340+" },
-    { label: "Asistencia Promedio", value: "98%" }
   ]
 };
